@@ -1,0 +1,99 @@
+
+1. What is an ADT?
+
+
+An Abstract Data Type (ADT) defines the behavior of a data structure without showing its internal implementation.
+It tells what operations can be performed, not how they are implemented.
+Example: Stack ADT supports push, pop, peek, is_empty and size operations.
+
+
+2. Why Stack Operations are O(1)?
+
+Stack operations such as push and pop happen at the top of the stack.
+No traversal is required.
+Each operation takes constant time regardless of the number of elements.
+Therefore, time complexity = O(1).
+
+
+3. Factorial (Recursive)
+
+Time Complexity:
+Best Case: O(1) (when n = 0)
+Worst Case: O(n)
+Big-O = O(n)
+Big-Ω = O(n)
+Big-Θ = O(n)
+Space Complexity:
+O(n) (due to recursion stack)
+Each recursive call waits for the next call to finish.
+
+
+4. Fibonacci
+
+(a) Naive Fibonacci
+Time Complexity:
+T(n) = T(n-1) + T(n-2) + O(1)
+Big-O = O(2ⁿ)
+Big-Ω = O(1)
+Big-Θ = O(2ⁿ)
+Space Complexity:
+O(n) (recursion depth)
+Why Naive Fibonacci is Slow?
+Because it solves the same subproblems multiple times.
+For example, fib(5) calculates fib(3) and fib(2) repeatedly.
+This causes exponential growth in function calls.
+(b) Memoized Fibonacci
+Time Complexity:
+Big-O = O(n)
+Big-Ω = O(n)
+Big-Θ = O(n)
+Each value is calculated only once and stored.
+Space Complexity:
+O(n) (memo array + recursion stack)
+Memoization avoids repeated calculations and improves efficiency.
+
+
+5. Tower of Hanoi
+
+Number of moves = 2ⁿ − 1
+For n = 3:
+2³ − 1 = 7 moves
+Time Complexity:
+O(2ⁿ)
+Space Complexity:
+O(n) (recursion depth)
+The problem is solved by breaking it into smaller subproblems:
+Move n-1 disks
+Move largest disk
+Move n-1 disks again
+
+
+6. Recursive Binary Search
+
+Recurrence Relation:
+T(n) = T(n/2) + O(1)
+Time Complexity:
+Big-O = O(log n)
+Big-Ω = O(1) (if element found at middle)
+Big-Θ = O(log n)
+Space Complexity:
+O(log n) (recursion stack)
+Binary search works using Divide & Conquer:
+Divide array into two halves
+Conquer one half
+Repeat
+
+
+7. Paradigm Reflection
+
+Divide & Conquer:
+Binary Search
+Problem is divided into smaller halves repeatedly.
+Dynamic Programming:
+Memoized Fibonacci
+Stores results to avoid repeated computation.
+Recursion:
+Tower of Hanoi
+Uses base case and smaller subproblem idea.
+Greedy (Example):
+Giving change using largest coin first.

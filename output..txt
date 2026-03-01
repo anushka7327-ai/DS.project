@@ -1,0 +1,61 @@
+----- Factorial Test Cases -----
+factorial(0) = 1
+factorial(1) = 1
+factorial(5) = 120
+factorial(10) = 3628800
+
+----- Fibonacci Test Cases -----
+
+n = 5
+Naive Fibonacci: 5
+Naive Calls: 15
+Memoized Fibonacci: 5
+Memo Calls: 9
+
+n = 10
+Naive Fibonacci: 55
+Naive Calls: 177
+Memoized Fibonacci: 55
+Memo Calls: 19
+
+n = 20
+Naive Fibonacci: 6765
+Naive Calls: 21891
+Memoized Fibonacci: 6765
+Memo Calls: 39
+
+n = 30
+Naive Fibonacci: 832040
+Naive Calls: 2692537
+Memoized Fibonacci: 832040
+Memo Calls: 59
+
+----- Tower of Hanoi (N = 3) -----
+Move disk 1 from A to C
+Move disk 2 from A to B
+Move disk 1 from C to B
+Move disk 3 from A to C
+Move disk 1 from B to A
+Move disk 2 from B to C
+Move disk 1 from A to C
+
+----- Recursive Binary Search -----
+
+Searching for 7
+Index: 3
+Mid indices visited: 3 
+
+Searching for 1
+Index: 0
+Mid indices visited: 3 1 0 
+
+Searching for 13
+Index: 6
+Mid indices visited: 3 5 6 
+
+Searching for 2
+Index: -1
+Mid indices visited: 3 1 0 
+
+Empty Array Test:
+Index: -1
